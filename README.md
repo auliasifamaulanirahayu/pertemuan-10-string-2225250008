@@ -32,6 +32,22 @@ python3 tugas/uji_test_case.py
 5. Jumlah kata = banyak elemen hasil `split()` pada nama bersih.
 6. Tampilkan hasil. 
 
+## Contoh Masukan
+
+```
+Nama: "  aulia   sifa maulani  rahayu "
+Kode kelas: "pmat   a 2025"
+```
+
+## Contoh Keluaran
+
+```
+Nama bersih : Aulia Sifa Maulani Rahayu
+Kode kelas : PMAT-A-2025
+Jumlah kata : 4
+Inisial : ASMR
+```
+
 ## Test Case
 | Input nama | Input kode | Hasil diharapkan | Hasil aktual | Status |
 |---|---|---|---|---|
