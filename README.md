@@ -57,7 +57,7 @@ Inisial : ASMR
 | ` siti nur aisyah ` | `kelas c` | Siti Nur Aisyah / KELAS-C / SNA | sama | Lulus |
 
 ## Refleksi
-Masalah teks yang saya temukan: sulit memahami code nya
+Masalah teks yang saya temukan: spasi berlebih di tengah nama yang tidak hilang kalau hanya memakai strip(), lalu menyelesaikannya dengan split() dan "". join(). 
 
 ## Sumber dan Bantuan
 Dokumentasi Python 3 (str), bahan ajar Pertemuan 10, dan bantuan AI (Claude)
