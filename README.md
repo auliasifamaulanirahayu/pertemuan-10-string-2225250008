@@ -30,7 +30,7 @@ python3 tugas/uji_test_case.py
 3. Pecah nama menjadi kata; inisial = huruf pertama setiap kata.
 4. Kode kelas: `strip()`, `upper()`, `split()`, lalu `"-".join(...)`.
 5. Jumlah kata = banyak elemen hasil `split()` pada nama bersih.
-6. Tampilkan hasil. (Ganti dengan bahasa Anda sendiri.)
+6. Tampilkan hasil. 
 
 ## Test Case
 | Input nama | Input kode | Hasil diharapkan | Hasil aktual | Status |
@@ -41,8 +41,7 @@ python3 tugas/uji_test_case.py
 | ` siti nur aisyah ` | `kelas c` | Siti Nur Aisyah / KELAS-C / SNA | sama | Lulus |
 
 ## Refleksi
-Masalah teks yang saya temukan: ... dan cara memperbaikinya: ...
-(Isi dengan pengalaman Anda sendiri.)
+Masalah teks yang saya temukan: sulit memahami code nya
 
 ## Sumber dan Bantuan
 Dokumentasi Python 3 (str), bahan ajar Pertemuan 10, dan bantuan AI (Claude)
